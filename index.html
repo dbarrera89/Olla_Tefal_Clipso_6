@@ -1,0 +1,296 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Guía Visual Olla a Presión T-fal Secure 5</title>
+    <!-- Carga de Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        /* Configuración de fuente Inter para todo el documento */
+        html { font-family: 'Inter', sans-serif; }
+        
+        /* Estilos personalizados para el pivote de seguridad */
+        .safety-indicator {
+            width: 10px;
+            height: 40px;
+            border-radius: 5px;
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+            transition: all 0.3s ease;
+            position: relative;
+            background-color: #f87171; /* Rojo inicial (peligro) */
+        }
+        .safety-indicator.safe {
+            background-color: #4ade80; /* Verde (seguro) */
+        }
+        .safety-indicator::before {
+            content: 'BAJO';
+            position: absolute;
+            top: -20px;
+            left: 50%;
+            transform: translateX(-50%);
+            font-size: 0.75rem;
+            font-weight: 600;
+            color: #b91c1c;
+        }
+        .safety-indicator.safe::before {
+            content: 'ALTO';
+            color: #166534;
+        }
+
+        /* Estilo para video embebido responsivo */
+        .video-responsive {
+            position: relative;
+            padding-bottom: 56.25%; /* 16:9 aspect ratio */
+            height: 0;
+            overflow: hidden;
+            max-width: 100%;
+            background: #000;
+            border-radius: 0.5rem;
+        }
+        .video-responsive iframe {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            border: 0;
+        }
+    </style>
+</head>
+<body class="bg-gray-50 min-h-screen p-4 sm:p-8">
+
+    <div class="max-w-4xl mx-auto bg-white shadow-xl rounded-xl p-6 sm:p-10">
+
+        <!-- TÍTULO PRINCIPAL -->
+        <header class="text-center mb-10 border-b pb-4">
+            <h1 class="text-3xl sm:text-4xl font-extrabold text-red-800">
+                Olla a Presión T-fal Secure 5
+            </h1>
+            <p class="mt-2 text-xl text-gray-600">
+                Guía Específica de Operación y Primer Uso
+            </p>
+        </header>
+
+        <!-- SECCIÓN DE VIDEO (REFERENCIA VISUAL) -->
+        <section id="video" class="mb-10 p-5 bg-red-50 rounded-lg shadow-inner">
+            <h2 class="text-2xl font-bold text-red-700 mb-4 flex items-center">
+                <svg class="w-6 h-6 mr-2" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 10l4.553-2.276A1 1 0 0121 8.618v6.764a1 1 0 01-1.447.894L15 14M5 18h8a2 2 0 002-2V8a2 2 0 00-2-2H5a2 2 0 00-2 2v8a2 2 0 002 2z"></path></svg>
+                Video Tutorial Olla Secure 5
+            </h2>
+            <p class="text-gray-600 mb-4">
+                cómo es REALMENTE esta olla exprés 🔥 (Precio, uso y opinión).
+            </p>
+            <div class="video-responsive">
+                <!-- Video de YouTube: Olla a presión Secure 5 Neo Tefal | Una comida sana y llena de vitaminas (referencia 1.1) -->
+                <iframe src="https://www.youtube.com/embed/fBuNc6zufrY" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+            </div>
+        </section>
+
+        <!-- SECCIÓN 1: PRIMER USO -->
+        <section id="primer-uso" class="mb-10">
+            <h2 class="text-3xl font-bold text-gray-800 mb-6 border-b-2 border-green-500 pb-2 flex items-center">
+                <svg class="w-7 h-7 mr-3 text-green-500" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8c1.657 0 3 .895 3 2s-1.343 2-3 2h-1a2 2 0 00-2 2v3m4-3h1a2 2 0 002-2v-3m2-3h-1a2 2 0 00-2-2v3m-4 3h1a2 2 0 002-2v-3"></path></svg>
+                1. Primera Puesta en Marcha
+            </h2>
+
+            <!-- Limpieza Inicial -->
+            <div class="mb-6">
+                <h3 class="text-xl font-semibold text-gray-700 mb-3">1.1 Limpieza y Preparación</h3>
+                <ul class="space-y-3 text-gray-600 list-none pl-0">
+                    <li class="flex items-start">
+                        <span class="flex-shrink-0 mr-3 text-green-500 font-bold text-lg">1.</span>
+                        <span class="font-bold">Lave:</span>Lave la olla, la canasta y el anillo de sellado (junta) con agua tibia y jabón. La tapa debe lavarse a mano.
+                    </li>
+                    <li class="flex items-start">
+                        <span class="flex-shrink-0 mr-3 text-green-500 font-bold text-lg">2.</span>
+                        <span class="font-bold">Verifique:</span> Asegúrese de que el tubo de evacuación de vapor y la válvula de funcionamiento estén limpios y libres de obstrucciones.
+                    </li>
+                    <li class="flex items-start">
+                        <span class="flex-shrink-0 mr-3 text-green-500 font-bold text-lg">3.</span>
+                        <span class="font-bold">Monte:</span> Vuelva a colocar la junta en la tapa.
+                    </li>
+                </ul>
+            </div>
+
+            <!-- Prueba de Agua -->
+            <div>
+                <h3 class="text-xl font-semibold text-gray-700 mb-3">1.2 Prueba de Presión (Obligatoria)</h3>
+                <div class="p-4 bg-yellow-100 rounded-lg border-l-4 border-yellow-500 text-gray-700">
+                    <p class="font-medium">Haga esta prueba para asegurar el correcto funcionamiento y sellado.</p>
+                    <ul class="mt-2 space-y-2 list-disc list-inside">
+                        <li>Vierta <span class="font-bold">hasta 2/3 de agua</span> (sin alimentos).</li>
+                        <li>Cierre la tapa y mueva la válvula de operación a la posición de <span class="font-bold">máxima presión</span> (Carne/Guisos).</li>
+                        <li>Cocine durante <span class="font-bold">20 minutos</span> una vez que el vapor comience a salir regularmente de la válvula.</li>
+                        <li>Apague, libere la presión y deseche el agua.</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <!-- SECCIÓN 2: SEGURIDAD Y COMPONENTES -->
+        <section id="seguridad" class="mb-10">
+            <h2 class="text-3xl font-bold text-gray-800 mb-6 border-b-2 border-red-500 pb-2 flex items-center">
+                <svg class="w-7 h-7 mr-3 text-red-500" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944c6.832 0 10.25 4.966 9.876 10.99A4 4 0 0118.06 20H5.94a4 4 0 01-3.816-6.066C1.75 7.91 5.168 2.944 12 2.944z"></path></svg>
+                2. Componentes Clave y Reglas de Seguridad
+            </h2>
+
+            <div class="grid md:grid-cols-2 gap-6 mb-6">
+                <!-- Componente 1: Asa de Cierre (Bayoneta) -->
+                <div class="p-4 bg-gray-100 rounded-lg shadow-md">
+                    <h3 class="text-lg font-bold text-gray-800">A. Cierre de Seguridad (Bayoneta)</h3>
+                    <p class="text-sm text-gray-600 mt-1">
+                        Se cierra girando la tapa en el sentido de las agujas del reloj hasta que los mangos se alinean o encajan.
+                    </p>
+                </div>
+                <!-- Componente 2: Válvula de Funcionamiento -->
+                <div class="p-4 bg-gray-100 rounded-lg shadow-md">
+                    <h3 class="text-lg font-bold text-gray-800">B. Válvula de Funcionamiento (Selector)</h3>
+                    <p class="text-sm text-gray-600 mt-1">
+                        Selector giratorio que define la presión (1 o 2) y la posición de liberación de vapor.
+                    </p>
+                </div>
+                <!-- Componente 3: Indicador de Presión (Pivote) -->
+                <div class="p-4 bg-gray-100 rounded-lg shadow-md flex items-center justify-between">
+                    <div>
+                        <h3 class="text-lg font-bold text-gray-800">C. Indicador de Bloqueo (Pivote Rojo)</h3>
+                        <p class="text-sm text-gray-600 mt-1">
+                            Sube si hay presión. <span class="font-bold text-red-600">No permite la apertura si está levantado.</span>
+                        </p>
+                    </div>
+                    <div class="safety-indicator" id="safety-pivote"></div>
+                </div>
+                <!-- Componente 4: Junta de Estanqueidad -->
+                <div class="p-4 bg-gray-100 rounded-lg shadow-md">
+                    <h3 class="text-lg font-bold text-gray-800">D. Válvula de Seguridad</h3>
+                    <p class="text-sm text-gray-600 mt-1">
+                        Mecanismo de seguridad que se activa si la presión es excesiva (expulsa vapor).
+                    </p>
+                </div>
+            </div>
+
+            <!-- Reglas de Llenado -->
+            <div class="mt-8 p-5 bg-red-100 rounded-lg border-l-4 border-red-500">
+                <h3 class="text-xl font-bold text-red-700 mb-3 flex items-center">
+                    <svg class="w-6 h-6 mr-2" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 9v2m0 4h.01m-6.938 4h13.856c1.54 0 2.503-1.637 1.637-2.91L13.637 5.09a3 3 0 00-5.274 0L4.305 15.09c-.866 1.273.1 2.91 1.637 2.91z"></path></svg>
+                    Reglas de Llenado y Apertura
+                </h3>
+                <ul class="space-y-2 text-red-700 font-medium list-disc list-inside">
+                    <li><span class="font-bold">Líquido Mínimo:</span> 250 ml.</li>
+                    <li><span class="font-bold">Llenado Máximo:</span> 2/3 de la capacidad (marca MAX).</li>
+                    <li><span class="font-bold">Alimentos Expansivos:</span> 1/3 de la capacidad (arroz, legumbres secas).</li>
+                    <li><span class="font-bold">APERTURA:</span> Solo cuando el Indicador de Bloqueo (C) esté completamente abajo.</li>
+                </ul>
+            </div>
+        </section>
+
+        <!-- SECCIÓN 3: CIERRE Y COCCIÓN -->
+        <section id="coccion" class="mb-10">
+            <h2 class="text-3xl font-bold text-gray-800 mb-6 border-b-2 border-blue-500 pb-2 flex items-center">
+                <svg class="w-7 h-7 mr-3 text-blue-500" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 10V3L4 14h7v7l9-11h-7z"></path></svg>
+                3. Proceso: Cierre, Presión y Cocción
+            </h2>
+
+            <div class="space-y-5">
+                <!-- Cierre -->
+                <div class="p-5 bg-blue-50 rounded-lg shadow-inner">
+                    <h3 class="text-xl font-semibold text-blue-700 mb-2">Cierre de la Tapa (Bayoneta)</h3>
+                    <p class="text-gray-700">
+                        1. Coloque la tapa sobre la olla, <span class="font-bold">alineando las flechas</span> de la tapa y el cuerpo de la olla.
+                        <br>2. <span class="font-bold">Gire la tapa hacia la izquierda</span> hasta que se detenga y sienta que el sistema de bloqueo (C) se ha activado. La olla está cerrada y lista para cocinar.
+                    </p>
+                </div>
+
+                <!-- Configuración de Válvula -->
+                <div class="p-5 bg-blue-50 rounded-lg shadow-inner">
+                    <h3 class="text-xl font-semibold text-blue-700 mb-2">Selección de Programa (B)</h3>
+                    <p class="text-gray-700 mb-2">
+                        Mueva el selector (B) a la posición deseada:
+                    </p>
+                    <ul class="space-y-1 text-gray-700 list-disc list-inside ml-4">
+                        <li><span class="font-bold">🥕 Vegetales (Presión Baja):</span> Para cocciones delicadas, pescados y verduras.</li>
+                        <li><span class="font-bold">🥩 Carnes/Guisos (Presión Alta):</span> Para carnes, estofados y legumbres.</li>
+                    </ul>
+                </div>
+
+                <!-- Acumulación de Presión -->
+                <div class="p-5 bg-blue-50 rounded-lg shadow-inner">
+                    <h3 class="text-xl font-semibold text-blue-700 mb-2">Calentamiento y Acumulación de Presión</h3>
+                    <p class="text-gray-700">
+                        1. Caliente a fuego <span class="font-bold">alto</span>.
+                        <br>2. El Pivote (C) se elevará, lo que indica que la olla está presurizada y la tapa bloqueada.
+                        <br>3. Cuando la válvula comience a liberar vapor de forma <span class="font-bold">rítmica y suave</span> ("siseo constante"), <span class="font-bold">REDUZCA el fuego</span> al mínimo necesario para mantener ese siseo sin excesivo escape de vapor.
+                    </p>
+                    <p class="mt-2 font-bold text-green-700">
+                        El tiempo de cocción de la receta comienza a contar desde el inicio de ese siseo rítmico.
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <!-- SECCIÓN 4: APERTURA SEGURA -->
+        <section id="apertura-segura" class="mb-10">
+            <h2 class="text-3xl font-bold text-gray-800 mb-6 border-b-2 border-purple-500 pb-2 flex items-center">
+                <svg class="w-7 h-7 mr-3 text-purple-500" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M18.364 18.364A9 9 0 0012 21.732l-1.071-1.071m-3.818-12.724l-.15.15A9 9 0 0012 2.268l1.071 1.071m-3.818 12.724l-.15.15A9 9 0 0012 21.732l1.071-1.071"></path></svg>
+                4. Despresurización y Apertura
+            </h2>
+
+            <!-- Despresurización -->
+            <h3 class="text-xl font-semibold text-gray-700 mb-3">Métodos de Despresurización</h3>
+            <div class="grid md:grid-cols-2 gap-4">
+                <div class="p-4 border border-gray-200 rounded-lg bg-white shadow-sm">
+                    <h4 class="font-bold text-purple-700">A. Natural (Lenta)</h4>
+                    <p class="text-sm text-gray-600">
+                        Retire la olla del fuego y déjela enfriar. La presión se liberará gradualmente. Ideal para carnes y guisos que requieren reposo.
+                    </p>
+                </div>
+                <div class="p-4 border border-gray-200 rounded-lg bg-white shadow-sm">
+                    <h4 class="font-bold text-purple-700">B. Rápida (Manual o Chorrito de Agua)</h4>
+                    <p class="text-sm text-gray-600">
+                        <span class="font-bold">Opción 1:</span> Gire la válvula (B) a la posición de **Escape de Vapor**.
+                        <br><span class="font-bold">Opción 2:</span> Coloque la olla bajo el chorro de agua fría, dirigiendo el agua solo a la tapa.
+                    </p>
+                </div>
+            </div>
+
+            <!-- Apertura -->
+            <div class="mt-6 p-5 bg-purple-100 rounded-lg border-l-4 border-purple-500">
+                <h3 class="text-xl font-bold text-purple-700 mb-3">Paso Final: Abrir la Olla</h3>
+                <p class="text-gray-700 font-medium">
+                    <span class="font-bold">SOLO cuando el Indicador de Bloqueo (C) haya descendido por completo.</span>
+                </p>
+                <p class="mt-2 text-sm text-gray-600">
+                    Gire la tapa en sentido contrario a las agujas del reloj (hacia la derecha) para desbloquear y levantar.
+                </p>
+            </div>
+        </section>
+
+        <!-- SECCIÓN 5: MANTENIMIENTO -->
+        <section id="mantenimiento" class="mb-6">
+            <h2 class="text-3xl font-bold text-gray-800 mb-6 border-b-2 border-orange-500 pb-2 flex items-center">
+                <svg class="w-7 h-7 mr-3 text-orange-500" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10.325 4.317c.426-1.756 2.924-1.756 3.35 0a1.724 1.724 0 002.573 1.066c1.543-.94 3.31.826 2.37 2.37a1.724 1.724 0 001.065 2.572c1.756.426 1.756 2.924 0 3.35a1.724 1.724 0 00-1.066 2.573c.94 1.543-.826 3.31-2.37 2.37a1.724 1.724 0 00-2.572 1.065c-.426 1.756-2.924 1.756-3.35 0a1.724 1.724 0 00-2.573-1.066c-1.543.94-3.31-.826-2.37-2.37a1.724 1.724 0 00-1.065-2.572c-1.756-.426-1.756-2.924 0-3.35a1.724 1.724 0 001.066-2.573c-.94-1.543.826-3.31 2.37-2.37a1.724 1.724 0 002.572-1.065z"></path></svg>
+                5. Mantenimiento y Cuidados
+            </h2>
+            <ul class="space-y-3 text-gray-600 list-none pl-0">
+                <li class="flex items-start">
+                    <span class="flex-shrink-0 mr-3 text-orange-500 font-bold text-lg">•</span>
+                    <span class="font-bold">Limpieza:</span> Lave la olla y la cesta después de cada uso. La tapa debe lavarse con la junta desmontada.
+                </li>
+                <li class="flex items-start">
+                    <span class="flex-shrink-0 mr-3 text-orange-500 font-bold text-lg">•</span>
+                    <span class="font-bold">Junta y Válvula:</span> Verifique periódicamente que la junta no esté dañada y que la válvula de funcionamiento esté completamente limpia.
+                </li>
+                <li class="flex items-start">
+                    <span class="flex-shrink-0 mr-3 text-orange-500 font-bold text-lg">•</span>
+                    <span class="font-bold">Almacenamiento:</span> Guarde la tapa invertida sobre la olla para que la junta no se deforme.
+                </li>
+            </ul>
+        </section>
+
+        <footer class="mt-10 pt-5 border-t text-center text-sm text-gray-500">
+            Cocinar a presión es rápido y seguro. ¡Disfrute de su T-fal Secure 5!
+        </footer>
+    </div>
+
+</body>
+</html>
